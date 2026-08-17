@@ -1,35 +1,90 @@
-# Math Test Project
+# Math Test
 
-Este projeto foi desenvolvido como parte do meu ciclo de estudos na Alura, focado em consolidar fundamentos de lógica de programação com Python. O objetivo principal é aplicar conceitos de estruturas de repetição, condicionais e manipulação de tipos de dados em um cenário prático de testes matemáticos.
+Projeto desenvolvido em Python para praticar fundamentos de lógica de programação através de um sistema simples de testes matemáticos.
 
-## O Projeto
+---
 
-O código consiste em um sistema de testes de matemática que desafia o usuário e monitora seu desempenho. Mais do que um simples teste, a lógica foi construída para simular um fluxo de diagnóstico: o programa identifica a entrada, processa a operação e valida o resultado final.
+## Sobre o projeto
 
-## Proxima etapa
-* Fazer o código imprimir um gráfico com os resultados dos usuários. (14/05/2026)✅
-* Substituir o formato json por SQL
-* Fazer uma IA para analisar os gráficos e os resultados e assim fazer um relatório.
+A aplicação gera operações matemáticas aleatórias e permite que o usuário responda aos desafios.
 
-### Principais Funcionalidades
+Durante a execução, o programa registra os resultados e contabiliza os acertos e erros.
 
-* **Geração de Operações**: Utilização da biblioteca `random` para criar desafios dinâmicos.
-* **Validação de Inputs**: Lógica de fluxo para processar as respostas do usuário.
-* **Monitoramento de Desempenho**: Sistema de contagem de acertos e erros em tempo real.
-* **Condição de Saída**: Implementação de interrupção do loop via comando do usuário.
+O projeto foi desenvolvido durante meus estudos de Python e serviu para colocar em prática conceitos básicos da linguagem.
 
-## Contexto de Desenvolvimento
+---
 
-Este repositório é o resultado prático de um método de estudo ativo. Após as aulas teóricas e o aprofundamento técnico via documentação e ferramentas de IA (NotebookLM), este código serve como o "teste de carga" para garantir que os conceitos de Python foram realmente absorvidos.
+## Funcionalidades
 
-## Tecnologias Utilizadas
+- Geração aleatória de operações matemáticas
+- Entrada e validação das respostas do usuário
+- Contagem de acertos e erros
+- Armazenamento dos resultados
+- Encerramento do teste através do comando do usuário
 
-* **Linguagem**: Python 3.14.4
-* **Bibliotecas**: `random`
-* **Ambiente**: VS Code / Git
+---
 
-## Como Executar
+## Conceitos praticados
 
-1. Clone o repositório:
-   ```bash
-   git clone [https://github.com/EnukNogueira/math_test.git](https://github.com/EnukNogueira/math_test.git)
+- [x] Variáveis e tipos de dados
+- [x] Estruturas condicionais
+- [x] Estruturas de repetição
+- [x] Entrada de dados
+- [x] Funções
+- [x] Manipulação de números
+- [x] Geração de valores aleatórios
+- [x] Leitura e escrita de arquivos JSON
+
+---
+
+## Tecnologias utilizadas
+
+- **Python 3**
+- **Random** — geração das operações
+- **JSON** — armazenamento dos resultados
+- **VS Code** — ambiente de desenvolvimento
+
+---
+
+## Estrutura do projeto
+
+- `mat.py` — código principal da aplicação
+- `resultados.json` — armazenamento dos resultados
+- `README.md` — documentação do projeto
+
+---
+
+## Como executar
+
+Clone o repositório:
+
+```bash
+git clone https://github.com/EnukNogueira/math_test.git
+cd math_test
+```
+
+Execute o programa:
+
+```bash
+python mat.py
+```
+
+---
+
+## Objetivo do estudo
+
+Este projeto representa uma das primeiras etapas dos meus estudos com Python.
+
+O objetivo foi praticar lógica de programação e transformar conceitos básicos da linguagem em uma aplicação funcional.
+
+---
+
+## Autor
+
+**Enuk Nogueira**
+
+Estudante de Análise e Desenvolvimento de Sistemas pela PUCPR, com foco em Análise de Dados e Ciência de Dados.
+
+[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/enuknogueira/)
+
+[![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/EnukNogueira)
