@@ -1,5 +1,6 @@
-import random
 import json
+import random
+
 import matplotlib.pyplot as plt
 
 name = input("Digite seu nome: ")
@@ -23,12 +24,12 @@ while True:
         print("Resposta errada, tente novamente!")
 
 
-    """Convertendo os Dados para Json"""
+    # Guardo a resposta em uma chave fixa para não misturar com o nome.
 
     data_for_round = {
         "nome do jogador": name,
         "conta": f"{number_1} + {number_2}",
-        f"{name}": response_user,
+        "resposta_dada": response_user,
         "resposta_correta": number_1 + number_2
     }
     try:
@@ -56,14 +57,25 @@ erros = 0
 
 
 for rodada in historico:
-    if rodada.get("nome do jogador") == name:
+    if not isinstance(rodada, dict) or rodada.get("nome do jogador") != name:
+        continue
+
+    if "resposta_dada" in rodada:
+        resposta_usuario = rodada["resposta_dada"]
+    elif name not in ("nome do jogador", "conta", "resposta_correta"):
+        # No formato antigo, o nome do jogador era a chave da resposta.
         resposta_usuario = rodada.get(name)
-        resposta_correta = rodada.get("resposta_correta")
-        
-        if resposta_usuario == resposta_correta:
-            acertos += 1
-        else:
-            erros += 1
+    else:
+        continue
+
+    resposta_correta = rodada.get("resposta_correta")
+    if type(resposta_usuario) is not int or type(resposta_correta) is not int:
+        continue
+
+    if resposta_usuario == resposta_correta:
+        acertos += 1
+    else:
+        erros += 1
 
 # Teste de biblioteca Matplotlib
 categorias = ['Acertos', 'Erros']
@@ -75,8 +87,7 @@ plt.title(f'Resultado de {name}')
 plt.xlabel('Resultados')
 plt.ylabel('Quantidade de Partidas')
 
-import math
 plt.yticks(range(0, max(quantidades) + 2))
 
-#Imprime o gráfico
+# Mostra o gráfico
 plt.show()
